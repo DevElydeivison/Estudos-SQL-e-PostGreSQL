@@ -1,0 +1,35 @@
+# Glossário SQL e PostgreSQL
+
+- **SGBD**: software que gerencia bancos de dados
+- **SQL**: linguagem declarativa para consulta e manipulação de dados
+- **DDL**: comandos de definição de estruturas, como CREATE e ALTER
+- **DML**: comandos que manipulam linhas, como INSERT, UPDATE e DELETE
+- **DCL**: comandos de controle de privilégios, como GRANT
+- **TCL**: comandos de transação, como COMMIT e ROLLBACK
+- **Schema**: namespace de objetos dentro de um banco
+- **Tabela**: relação composta por linhas e colunas
+- **Tupla**: linha de uma relação
+- **Chave primária**: identificador único não nulo de uma linha
+- **Chave estrangeira**: restrição de referência entre tabelas
+- **Constraint**: regra de integridade aplicada aos dados
+- **NULL**: ausência de valor conhecido; não equivale a zero
+- **JOIN**: combinação de linhas entre fontes
+- **Cardinalidade**: quantidade e relação entre registros
+- **CTE**: expressão temporária nomeada com WITH
+- **Window function**: cálculo por partição que preserva linhas
+- **MVCC**: controle de concorrência por versões de linhas
+- **ACID**: atomicidade, consistência, isolamento e durabilidade
+- **Índice**: estrutura auxiliar para acesso eficiente
+- **B-tree**: estrutura de índice padrão para igualdade e intervalos
+- **GIN**: índice invertido adequado a certos tipos compostos
+- **BRIN**: índice resumido por faixas de páginas
+- **Query planner**: componente que escolhe plano de execução
+- **EXPLAIN**: comando para inspecionar plano de consulta
+- **Vacuum**: manutenção que recupera espaço reutilizável de tuplas mortas
+- **WAL**: registro antecipado de alterações para recuperação
+- **RLS**: segurança por linha com políticas
+- **UPSERT**: INSERT com tratamento de conflito
+- **Deadlock**: espera circular entre transações
+- **Idempotência**: operação repetida sem alterar resultado após a primeira aplicação
+- **Materialized view**: resultado de consulta armazenado fisicamente
+- **SQL injection**: injeção de sintaxe SQL via entrada não tratada
